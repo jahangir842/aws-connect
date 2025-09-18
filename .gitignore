@@ -1,0 +1,28 @@
+# Local .terraform directories
+.terraform/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Exclude all .tfstate files and backups
+*.tfstate
+*.tfstate.*
+
+# Ignore override files as they are usually local
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore plan output files
+*.tfplan
+
+# Ignore sensitive variable files (if you store creds locally)
+*.tfvars
+*.tfvars.json
+terraform.tfvars
+
+# Ignore CLI config
+.terraformrc
+terraform.rc
